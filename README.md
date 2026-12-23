@@ -6,15 +6,24 @@ I built Summit Sums for my children because I believe practising maths should be
 
 ![Summit Sums woodland gameplay](docs/woodland.png)
 
+## What's new in 1.1.0
+
+- Six varied environments across woodland valleys, sandstone canyons and alpine mountains: Blender-authored terrain, richer vegetation, water, ruins, and obstacles.
+- Reworked fantasy runner models, materials, rigging, and movement, with a more unified painterly colour palette.
+- Updated menu, readable outlined text, heart indicators, and better selection highlights.
+- Rendering and course-update optimisations to reduce unnecessary work. Performance varies by Mac and settings.
+
+[Watch the 20-second gameplay trailer](https://github.com/artnames/summit-sums/releases/tag/v1.1.0).
+
 ## Play
 
 Summit Sums is free to play, with no adverts, purchases or accounts. Scores and unlocks are stored locally on your computer.
 
-- Download the Mac build from [Releases](https://github.com/artnames/summit-sums/releases) (version 1.0.0).
+- Download the Mac build from [Releases](https://github.com/artnames/summit-sums/releases) (version 1.1.0).
 - Extract the complete ZIP into a folder you own and read the included instructions.
-- Launch the game, select a year group and difficulty, then press Enter to begin.
+- Double-click `Play Summit Sums.command` in the extracted folder, select a year group and difficulty, then press Enter to begin. Keep the launcher alongside the app.
 
-The initial release targets Apple silicon Macs (macOS 14 or newer; tested on macOS 15.8.3). Windows, Intel Mac and browser versions have not been tested.
+This release targets Apple silicon Macs (macOS 14 or newer; tested on macOS 15.8.3). Windows, Intel Mac and browser versions have not been tested.
 
 ### Maths and difficulty
 
@@ -35,6 +44,8 @@ Points = distance travelled × active year group × difficulty factor. Evolution
 Enter three arcade-style initials to save your score in the local top ten. Unlock five bonus characters by achieving a single-run score of 250, 500, 1,000, 1,500 or 2,000 points. Parents can use **Reset Progress** on the main menu to clear scores and character unlocks (the game keeps a local recovery backup).
 
 ![Choose difficulty and a runner](docs/menu.png)
+
+![Solve a maths question](docs/quiz.png)
 
 <details>
 <summary>More gameplay screenshots</summary>

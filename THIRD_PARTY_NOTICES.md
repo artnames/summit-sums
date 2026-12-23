@@ -29,3 +29,12 @@ Moveset Free by NoMicro Studio, https://moveset3d.com/ — baked and adapted spr
 
 ## Original work
 Runner characters, portraits, terrain, ruins, obstacles, authored materials and supplemental foliage were created for Summit Sums. The project includes no ripped game assets or commercial marketplace asset packs. The rendering engine's built-in fonts/materials are not redistributed separately.
+
+## Additional 1.1.0 assets and fonts
+
+- [Dead Tree Trunk 02](https://polyhaven.com/a/dead_tree_trunk_02), Jenelle van Heerden and Rico Cilliers; [Fine Grained Wood](https://polyhaven.com/a/fine_grained_wood), Rob Tuytel; [Ganges River Pebbles](https://polyhaven.com/a/ganges_river_pebbles); [Sunflowers (Pure Sky)](https://polyhaven.com/a/sunflowers_puresky), Sergej Majboroda and Jarod Guest. Poly Haven CC0 1.0.
+- MakeHuman Community base mesh and youth/adult target assets, CC0 1.0; adapted anatomy only, no MakeHuman program distributed. [Licence](https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md).
+- USGS 3DEP elevation data courtesy of the U.S. Geological Survey, via [Mapzen Terrain Tiles](https://registry.opendata.aws/terrain-tiles/). [Dataset attribution and terms](https://github.com/tilezen/joerd/blob/master/docs/attribution.md). Resampled and sculpted for fictional scenery.
+- Fredoka and Nunito fonts: SIL Open Font License 1.1. Full font licence texts distributed with the game.
+
+AI-assisted original art, code and design work was created for this project; no Nintendo game assets are included.
